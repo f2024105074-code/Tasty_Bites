@@ -1,0 +1,181 @@
+/* Google Font */
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F8FAFC;
+    margin:0;
+}
+
+/* Navbar */
+.navbar{
+    background:#0F172A;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+    color:#FBBF24 !important;
+}
+
+.nav-link{
+    color:white !important;
+    font-size:16px;
+    margin-left:10px;
+}
+
+.nav-link:hover{
+    color:#FBBF24 !important;
+}
+
+/* Hero Section */
+.hero{
+    padding:60px 20px;
+}
+
+.hero h1{
+    color:#1E3A8A;
+    font-weight:700;
+}
+
+.hero p{
+    color:#475569;
+    font-size:20px;
+}
+
+.hero-img{
+    width:80%;
+    max-width:700px;
+    margin-top:20px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Custom Button */
+.btn-custom{
+    background:#2563EB;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    border:none;
+}
+
+.btn-custom:hover{
+    background:#1D4ED8;
+    color:white;
+}
+
+/* Headings */
+h1,h2{
+    color:#1E3A8A;
+    font-weight:700;
+}
+
+/* Cards */
+.custom-card{
+    border:none;
+    border-radius:20px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.custom-card:hover{
+    transform:translateY(-8px);
+}
+
+.custom-card .card-body{
+    text-align:center;
+    padding:25px;
+}
+
+.custom-card h4{
+    color:#1E3A8A;
+}
+
+/* Menu Images */
+.food-img{
+    height:250px;
+    object-fit:cover;
+}
+
+/* Gallery Images */
+.gallery-img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.gallery-img:hover{
+    transform:scale(1.05);
+}
+
+/* Contact Form */
+form{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-control{
+    border-radius:10px;
+}
+
+/* Footer */
+.footer{
+    background:#0F172A;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:50px;
+}
+
+/* Active Link */
+.nav-link.active{
+    color:#FBBF24 !important;
+    font-weight:bold;
+}
+/* Cart Page */
+
+.cart-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    max-width:700px;
+    margin:auto;
+}
+
+.cart-title{
+    color:#1E3A8A;
+    font-weight:700;
+}
+
+.order-note{
+    color:#64748B;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.cart-box label{
+    font-weight:600;
+    color:#1E3A8A;
+}
+
+.cart-box select,
+.cart-box input,
+.cart-box textarea{
+    border-radius:10px;
+    border:1px solid #CBD5E1;
+}
+
+.cart-box select:focus,
+.cart-box input:focus,
+.cart-box textarea:focus{
+    border-color:#2563EB;
+    box-shadow:0 0 5px rgba(37,99,235,0.3);
+}
